@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Event Management</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    </head>
+
+<body class="bg-gray-100" style="font-family: 'Poppins', sans-serif;">
+
+{% if messages %}
+    {% for message in messages %}
+        <div class="bg-green-500 text-white text-center p-4 font-bold">
+            {{ message }}
+        </div>
+    {% endfor %}
+{% endif %}
+
+    <!-- HEADER -->
+    <header class="bg-blue-900 text-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+
+            <div class="flex items-center gap-4">
+
+    <img src="/media/event_images/logo.png"
+         alt="College Logo"
+          class="w-20 h-20 object-contain">
+
+        <div>
+            <h1 class="text-3xl font-bold">
+                St. Xavier's College Ranchi
+            </h1>
+
+            <p class="text-sm text-gray-200">
+                College Event Management System
+            </p>
+        </div>
+
+    </div>
+
+            <div>
+                <a href="/admin/"
+                   class="bg-white text-blue-900 px-4 py-2 rounded-lg font-semibold hover:bg-gray-200 transition">
+                    Admin
+                <a href="/events/winners/"
+                    class="bg-yellow-400 text-black px-4 py-2 rounded-lg font-semibold hover:bg-yellow-500 transition">
+                    Winners
+                </a>
+                </a>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="bg-gradient-to-br from-blue-900 via-indigo-900 to-black text-white py-28">
+
+        <div class="max-w-6xl mx-auto text-center px-6">
+
+            <h2 class="text-6xl font-extrabold mb-6 leading-tight">
+                Welcome to College Events
+            </h2>
+
+            <p class="text-lg text-gray-200 mb-8">
+                Explore exciting college events, competitions, workshops,
+                and cultural programs.
+            </p>
+
+            <a href="#events"
+                class="bg-white text-blue-900 px-10 py-4 rounded-2xl font-bold hover:scale-105 hover:bg-gray-200 transition duration-300 shadow-xl">
+                Explore Events
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- EVENTS SECTION -->
+    <section id="events" class="max-w-7xl mx-auto px-6 py-16">
+
+        <h2 class="text-4xl font-bold text-center text-gray-800 mb-12">
+            Upcoming Events
+        </h2>
+
+        <!-- EVENT GRID -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            {% for event in events %}
+
+            <div class="bg-white rounded-3xl shadow-lg overflow-hidden hover:shadow-2xl transition duration-300 border border-gray-200">
+
+    <!-- EVENT IMAGE -->
+    {% if event.image %}
+
+    <div class="w-full h-[420px] bg-white flex items-center justify-center p-4 overflow-hidden">
+
+        <img src="{{ event.image.url }}"
+             alt="{{ event.name }}"
+             class="max-h-full max-w-full object-contain rounded-xl">
+
+    </div>
+
+    {% endif %}
+
+    <!-- EVENT CONTENT -->
+    <div class="p-6">
+
+        <h3 class="text-2xl font-bold text-gray-800 mb-3">
+            {{ event.name }}
+        </h3>
+
+        <p class="text-gray-600 mb-2">
+            📅 <span class="font-semibold">Date:</span>
+            {{ event.date }}
+        </p>
+
+        <p class="text-gray-600 mb-4">
+            📍 <span class="font-semibold">Venue:</span>
+            {{ event.venue }}
+        </p>
+
+        <!-- BUTTONS -->
+        <div class="flex gap-3">
+
+            <a href="/events/event/{{ event.id }}/"
+               class="bg-blue-900 text-white px-6 py-3 rounded-xl font-semibold hover:bg-blue-700 transition duration-300">
+                View Details
+            </a>
+
+            <a href="/events/register/{{ event.id }}/"
+               class="bg-green-600 text-white px-6 py-3 rounded-xl font-semibold hover:bg-green-500 transition duration-300">
+                Register
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+            {% endfor %}
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-blue-900 text-white text-center py-5">
+
+        <p>
+            © 2026 St. Xavier's College Ranchi | Event Management System
+        </p>
+
+    </footer>
+
+</body>
+</html>

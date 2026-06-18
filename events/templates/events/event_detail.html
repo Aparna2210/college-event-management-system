@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ event.name }}</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+    <!-- HEADER -->
+    <header class="bg-blue-900 text-white shadow-lg">
+
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+
+            <div>
+                <h1 class="text-3xl font-bold">
+                    St. Xavier's College Ranchi
+                </h1>
+
+                <p class="text-sm text-gray-200">
+                    Event Details
+                </p>
+            </div>
+
+            <a href="/events/"
+               class="bg-white text-blue-900 px-5 py-2 rounded-lg font-semibold hover:bg-gray-200 transition">
+                Back
+            </a>
+
+        </div>
+
+    </header>
+
+    <!-- MAIN SECTION -->
+    <section class="max-w-5xl mx-auto px-6 py-12">
+
+        <div class="bg-white rounded-3xl shadow-2xl overflow-hidden">
+
+            <!-- IMAGE -->
+            {% if event.image %}
+            <div class="flex justify-center items-center bg-gray-100 p-6">
+                <img 
+                    src="{{ event.image.url }}"
+                    alt="{{ event.name }}"
+                    class="max-w-full max-h-[700px] object-contain rounded-2xl shadow-md"
+>
+
+            </div>
+            {% endif %}
+
+            <!-- CONTENT -->
+            <div class="p-10">
+
+                <!-- EVENT TITLE -->
+                <h2 class="text-5xl font-bold text-gray-800 mb-8 text-center">
+                    {{ event.name }}
+                </h2>
+
+                <!-- INFO CARDS -->
+                <div class="grid md:grid-cols-2 gap-6 mb-10">
+
+                    <!-- DATE -->
+                    <div class="bg-blue-50 p-6 rounded-2xl shadow">
+
+                        <h3 class="text-2xl font-bold text-blue-900 mb-3">
+                            📅 Event Date
+                        </h3>
+
+                        <p class="text-gray-700 text-lg">
+                            {{ event.date }}
+                        </p>
+
+                    </div>
+
+                    <!-- VENUE -->
+                    <div class="bg-green-50 p-6 rounded-2xl shadow">
+
+                        <h3 class="text-2xl font-bold text-green-800 mb-3">
+                            📍 Venue
+                        </h3>
+
+                        <p class="text-gray-700 text-lg">
+                            {{ event.venue }}
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- DESCRIPTION -->
+                <div class="bg-gray-50 p-8 rounded-2xl mb-10">
+
+                    <h3 class="text-3xl font-bold text-gray-800 mb-5">
+                        About This Event
+                    </h3>
+
+                    <p class="text-gray-600 leading-9 text-lg">
+
+                        {{ event.description }}
+
+                    </p>
+
+                </div>
+
+                <!-- REGISTER BUTTON -->
+                <div class="text-center">
+
+                    <a href="/events/register/{{ event.id }}/"
+                       class="bg-green-600 text-white px-10 py-4 rounded-xl text-xl font-semibold hover:bg-green-500 transition shadow-lg">
+
+                        Register Now
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+</html>
