@@ -1,0 +1,198 @@
+﻿Diagnose log at 2026-06-18T06:39:03Z
+
+AppPath: C:\Program Files\Git\mingw64\bin\git-credential-manager.exe
+InstallDir: C:\Program Files\Git\mingw64\bin\
+Version: 2.7.3+5fa7116896c82164996a609accd1c5ad90fe730a
+
+------------
+Diagnostic: Environment
+Skipped: False
+Success: True
+Exception: None
+Log:
+OSType: Windows
+OSVersion: 10.0 (build 26200)
+Reading environment variables... OK
+ Variables:
+SESSIONNAME=Console
+ProgramFiles(x86)=C:\Program Files (x86)
+MSYSTEM=MINGW64
+ProgramW6432=C:\Program Files
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 186 Stepping 2, GenuineIntel
+OnlineServices=Online Services
+PROCESSOR_ARCHITECTURE=AMD64
+VSCODE_GIT_ASKPASS_MAIN=c:\Users\aparn\AppData\Roaming\Code\User\globalStorage\vscode.git\askpass\493597c785d4c5cb\askpass-main.js
+Path=C:/Program Files/Git/mingw64/libexec/git-core;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\aparn\bin;c:\Users\aparn\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\aparn\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Program Files\Common Files\Oracle\Java\javapath;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\MinGW;C:\MinGW\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Users\aparn\AppData\Local\Microsoft\WindowsApps;C:\Users\aparn\AppData\Local\Programs\Microsoft VS Code\bin;C:\MinGW\bin;c:\Users\aparn\.vscode\extensions\ms-python.debugpy-2026.6.0-win32-x64\bundled\scripts\noConfigScripts
+VSCODE_GIT_IPC_HANDLE=\\.\pipe\vscode-git-86af063642-sock
+PROCESSOR_REVISION=ba02
+TEMP=C:\Users\aparn\AppData\Local\Temp
+USERPROFILE=C:\Users\aparn
+CommonProgramFiles(x86)=C:\Program Files (x86)\Common Files
+LOGONSERVER=\\APARNA
+TERM=xterm-256color
+PYDEVD_DISABLE_FILE_VALIDATION=1
+USERNAME=aparn
+SystemRoot=C:\WINDOWS
+VSCODE_DEBUGPY_ADAPTER_ENDPOINTS=c:\Users\aparn\.vscode\extensions\ms-python.debugpy-2026.6.0-win32-x64\.noConfigDebugAdapterEndpoints\endpoint-c236b06d09d204c7.txt
+CHROME_CRASHPAD_PIPE_NAME=\\.\pipe\crashpad_23516_XLTPBKCGCIVRZEGG
+GIT_EXEC_PATH=C:/Program Files/Git/mingw64/libexec/git-core
+PLINK_PROTOCOL=ssh
+VSCODE_A11Y_MODE=0
+OneDrive=C:\Users\aparn\OneDrive
+USERDOMAIN_ROAMINGPROFILE=APARNA
+VSCODE_NONCE=1df882f3-1ac9-4175-9b15-be4152755aed
+CommonProgramFiles=C:\Program Files\Common Files
+ZES_ENABLE_SYSMAN=1
+PYTHON_BASIC_REPL=1
+ProgramData=C:\ProgramData
+platformcode=KV
+GIT_ASKPASS=c:\Users\aparn\AppData\Roaming\Code\User\globalStorage\vscode.git\askpass\493597c785d4c5cb\askpass.sh
+HOMEPATH=\Users\aparn
+IGCCSVC_DB=AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAds3Gv7IMzUKkepQDJtVC1QQAAAACAAAAAAAQZgAAAAEAACAAAABQYNVb3Wrrifu0l3Y/TvN0/tIfRtnNm1jKbVIXqcseQgAAAAAOgAAAAAIAACAAAAC7Y1nTmdHl1KuOPSa/V824GxdNPnDL1IJ6trBNU06riGAAAABbW+9sewXWjf+38x/ol6mXb6xBHpES5wWJHYM6djtFUg8QXhtHh8pj41xJC+WvwQ3l6kkgVC3RQjsuCN+JjAtxz4iOTuK/hjeodOtL/UGJIwySwYAu8Huw+9YoPFqxFcJAAAAAiK1mLWEh3paWVWmXb+RS6pF4303Wvfv22GxOAuNTKQKOqp1eQhZOeGyZI8vZJAI2DKZo775tzZSir2YGIFNx0A==
+COMPUTERNAME=APARNA
+PYTHONSTARTUP=c:\Users\aparn\AppData\Roaming\Code\User\workspaceStorage\027cf917a057cc615ddd0dc1023ecbf9\ms-python.python\pythonrc.py
+VSCODE_INJECTION=1
+ALLUSERSPROFILE=C:\ProgramData
+CommonProgramW6432=C:\Program Files\Common Files
+COPILOT_DEBUG_NONCE=475e22a4ccbc04ce8da0051aeebfd729
+EFC_9112_1592913036=1
+TMP=C:\Users\aparn\AppData\Local\Temp
+DriverData=C:\Windows\System32\Drivers\DriverData
+HOMEDRIVE=C:
+windir=C:\WINDOWS
+GIT_TRACE2_PARENT_SID=087feec1-36ee-4283-b226-e4dec67b559f
+SystemDrive=C:
+NUMBER_OF_PROCESSORS=16
+OS=Windows_NT
+ProgramFiles=C:\Program Files
+ComSpec=C:\WINDOWS\system32\cmd.exe
+VSCODE_STABLE=1
+PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL
+HOME=C:\Users\aparn
+LANG=en_US.UTF-8
+PSModulePath=C:\Users\aparn\OneDrive\Documents\WindowsPowerShell\Modules;C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules
+TMPDIR=C:\Users\aparn\AppData\Local\Temp
+APPDATA=C:\Users\aparn\AppData\Roaming
+USERDOMAIN=APARNA
+PROCESSOR_LEVEL=6
+asl.log=Destination=file
+LOCALAPPDATA=C:\Users\aparn\AppData\Local
+VSCODE_GIT_ASKPASS_NODE=C:\Users\aparn\AppData\Local\Programs\Microsoft VS Code\Code.exe
+BUNDLED_DEBUGPY_PATH=c:\Users\aparn\.vscode\extensions\ms-python.debugpy-2026.6.0-win32-x64\bundled\libs\debugpy
+TERM_PROGRAM_VERSION=1.124.2
+RegionCode=APJ
+OneDriveConsumer=C:\Users\aparn\OneDrive
+COLORTERM=truecolor
+PUBLIC=C:\Users\Public
+TERM_PROGRAM=vscode
+VSCODE_GIT_ASKPASS_EXTRA_ARGS=
+EFC_9112_4126798990=1
+
+
+------------
+Diagnostic: File system
+Skipped: False
+Success: True
+Exception: None
+Log:
+Temporary directory is 'C:\Users\aparn\AppData\Local\Temp\'...
+Checking basic file I/O...
+Writing to temporary file 'C:\Users\aparn\AppData\Local\Temp\d1104d888bd910ac7e53584b'... OK
+Reading from temporary file 'C:\Users\aparn\AppData\Local\Temp\d1104d888bd910ac7e53584b'... OK
+Deleting temporary file 'C:\Users\aparn\AppData\Local\Temp\d1104d888bd910ac7e53584b'... OK
+Testing IFileSystem instance...
+UserHomePath: C:\Users\aparn
+UserDataDirectoryPath: C:\Users\aparn\.gcm
+GetCurrentDirectory(): C:\Users\aparn\OneDrive\Desktop\project2.0\college_event
+
+------------
+Diagnostic: Networking
+Skipped: False
+Success: True
+Exception: None
+Log:
+Checking networking and HTTP stack...
+Creating HTTP client... OK
+IsNetworkAvailable: True
+Sending HEAD request to http://example.com...Sending HEAD request to https://example.com... OK
+ OK
+Acquiring free TCP port... OK
+Testing local HTTP loopback connections...
+Creating new HTTP listener for http://localhost:65296/... OK
+Waiting for loopback connection... OK
+Writing response... OK
+Waiting for response data... OK
+Loopback connection data OK
+
+------------
+Diagnostic: Git
+Skipped: False
+Success: True
+Exception: None
+Log:
+Getting Git version... OK
+Git version is '2.54.0.windows.1'
+Locating current repository...Git repository at 'C:/Users/aparn/OneDrive/Desktop/project2.0/college_event/.git'
+ OK
+Listing all Git configuration... OK
+Git configuration:
+file:C:/Program Files/Git/etc/gitconfig	diff.astextplain.textconv=astextplain
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.clean=git-lfs clean -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.smudge=git-lfs smudge -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.process=git-lfs filter-process
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.required=true
+file:C:/Program Files/Git/etc/gitconfig	http.sslbackend=schannel
+file:C:/Program Files/Git/etc/gitconfig	core.autocrlf=true
+file:C:/Program Files/Git/etc/gitconfig	core.fscache=true
+file:C:/Program Files/Git/etc/gitconfig	core.symlinks=false
+file:C:/Program Files/Git/etc/gitconfig	pull.rebase=false
+file:C:/Program Files/Git/etc/gitconfig	credential.helper=manager
+file:C:/Program Files/Git/etc/gitconfig	credential.https://dev.azure.com.usehttppath=true
+file:C:/Program Files/Git/etc/gitconfig	init.defaultbranch=master
+file:C:/Users/aparn/.gitconfig	user.name=Aparna Gupta
+file:C:/Users/aparn/.gitconfig	user.email=aparnagupta22102003@gmail.com
+file:.git/config	core.repositoryformatversion=0
+file:.git/config	core.filemode=false
+file:.git/config	core.bare=false
+file:.git/config	core.logallrefupdates=true
+file:.git/config	core.symlinks=false
+file:.git/config	core.ignorecase=true
+file:.git/config	remote.origin.url=https://github.com/Aparna2210/college-event-management-system.git
+file:.git/config	remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
+
+
+------------
+Diagnostic: Credential storage
+Skipped: False
+Success: True
+Exception: None
+Log:
+ICredentialStore instance is of type: CredentialStore
+Writing test credential... OK
+Reading test credential... OK
+Deleting test credential... OK
+
+------------
+Diagnostic: Microsoft authentication (AAD/MSA)
+Skipped: False
+Success: True
+Exception: None
+Log:
+Broker is not enabled.
+Flow type is: Auto
+Gathering MSAL token cache data... OK
+CacheDirectory: C:\Users\aparn\AppData\Local\.IdentityService
+CacheFileName: msal.cache
+CacheFilePath: C:\Users\aparn\AppData\Local\.IdentityService\msal.cache
+Creating cache helper... OK
+Verifying MSAL token cache persistence... OK
+
+------------
+Diagnostic: GitHub API
+Skipped: False
+Success: True
+Exception: None
+Log:
+Using 'https://github.com/' as API target.
+Querying '/meta' endpoint... OK
+
